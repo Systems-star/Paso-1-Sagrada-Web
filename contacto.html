@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Sagrada</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contacto">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Ir al inicio">
+      <span class="logo-slot"><img src="Logo.jpeg" alt="Logo de Sagrada"></span>
+      <span><strong>Sagrada</strong><small>Naturaleza sembrada</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Navegacion principal">
+      <a href="index.html" data-nav="inicio">Inicio</a>
+      <a href="productos.html" data-nav="productos">Productos</a>
+      <a href="ofertas.html" data-nav="ofertas">Oferta</a>
+      <a href="sostenibilidad.html" data-nav="sostenibilidad">Sostenibilidad</a>
+      <a href="contacto.html" data-nav="contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact-layout">
+      <div class="contact-copy reveal">
+        <p class="eyebrow">Hablemos</p>
+        <h1>Haz tu pedido o consulta por los productos Sagrada.</h1>
+        <p>Completa el formulario y el mensaje se preparara en tu correo para enviarlo. Se necesita cambiar la dirección del correro electrónico. si deseas usar otro contacto.</p>
+        <div class="contact-data">
+          <p><strong>Correo:</strong> hola@sagrada.pe</p>
+          <p><strong>Horario:</strong> Lunes a sabado, 9:00 a.m. - 6:00 p.m.</p>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" action="mailto:hola@sagrada.pe" method="post" enctype="text/plain">
+        <label>
+          Nombre
+          <input type="text" name="nombre" placeholder="Tu nombre" required>
+        </label>
+        <label>
+          Correo
+          <input type="email" name="correo" placeholder="tu@email.com" required>
+        </label>
+        <label>
+          Producto
+          <select name="producto" required>
+            <option value="">Selecciona una opcion</option>
+            <option>Aromatizante</option>
+            <option>Compostera</option>
+            <option>Insecticida natural</option>
+            <option>Kit ecologico</option>
+          </select>
+        </label>
+        <label>
+          Mensaje
+          <textarea name="mensaje" rows="5" placeholder="Cuéntanos qué necesitas" required></textarea>
+        </label>
+        <button class="btn primary" type="submit">Enviar consulta</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Sagrada - Naturaleza sembrada</p>
+    <p>Gracias por elegir una rutina mas natural.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

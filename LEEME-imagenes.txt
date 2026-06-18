@@ -1,0 +1,21 @@
+Coloca aqui las imagenes con estos nombres para que la web use las fotos correctas:
+
+1. logo-sagrada.jpg
+   Logo de Sagrada.
+
+2. aromatizante.jpg
+   Foto del Aromatizante.
+
+3. composta.jpg
+   Foto de la Composta o Compostera.
+
+4. insecticida-natural.jpg
+   Foto del Insecticida Natural.
+
+5. diseno-principal.jpg
+   Imagen principal de la web.
+
+6. kit-oferta.jpg
+   Imagen del kit de productos en oferta.
+
+Si tus archivos estan en PNG o WEBP, puedes cambiar la extension en el HTML o renombrarlos a .jpg.
